@@ -124,11 +124,11 @@ export default memo(function TreeNode({ keyName, value, path, depth, selectedPat
 
         {/* Key + value or bracket placeholder */}
         <div className="flex-1 code-font flex items-center gap-2">
-          <span className="text-blue-500 font-mono">"{keyName}"</span>
+          <span className="text-blue-500 font-mono whitespace-nowrap">"{keyName}"</span>
           <span className="text-gray-500 font-mono">:</span>
 
           {leaf ? (
-            <span className="ml-1 truncate max-w-[60vw]">{renderColoredValue(value)}</span>
+            <span className="ml-1 whitespace-nowrap">{renderColoredValue(value)}</span>
           ) : (
             <span className={`${bracketColor} font-mono ml-1`}>
               {open ? openBracket : isArray ? "[]" : "{}"}
